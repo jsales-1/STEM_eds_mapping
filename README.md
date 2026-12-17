@@ -1,6 +1,6 @@
 <h1><p align='center'>STEM_eds_mapping</p></h1>
 
-<h4><p align='justify'>Este repositório consiste no tratamento de arquivos <code>.CSV</code> e <code>.PNG</code> para a realização da exibição de mapeamentos de EDS (Energy-Dispersive X-ray Spectroscopy). O objetivo é processar os dados brutos exportados do software de aquisição, calcular a resolução espacial a partir da barra de escala e gerar visualizações dos mapas elementares — individualmente, em matriz ou sobrepostos à imagem de elétrons. <br> Os dados experimentais foram obtidos em um microscópio eletrônico de transmissão <strong>JEOL 2100</strong> equipado com detector <strong>Oxford EDS</strong>. Os arquivos de mapeamento elementar (mapas de intensidade por elemento, em formato <code>.CSV</code>) e as imagens de elétrons (<code>.PNG</code>) foram exportados pelo software <strong>AZtec</strong> (Oxford Instruments).</p></h4>
+<h4><p align='justify'>Este repositório foi desenvolvido no contexto de análise de dados de STEM/EDS (Scanning Transmission Electron Microscopy acoplada à Energy-Dispersive X-ray Spectroscopy), com o objetivo de tratar os arquivos <code>.CSV</code> e <code>.PNG</code> exportados pelo software <strong>AZtec</strong> (Oxford Instruments) e gerar visualizações dos mapeamentos elementares. O fluxo de processamento inclui o cálculo da resolução espacial a partir da barra de escala e a exibição dos mapas elementares — individualmente, em matriz ou sobrepostos à imagem de elétrons. <br> Os dados experimentais foram obtidos em um microscópio eletrônico de transmissão <strong>JEOL 2100</strong> equipado com detector <strong>Oxford EDS</strong>. Os arquivos de mapeamento elementar (mapas de intensidade por elemento, em formato <code>.CSV</code>) e as imagens de elétrons (<code>.PNG</code>) foram exportados pelo software <strong>AZtec</strong> (Oxford Instruments). As amostras analisadas são provenientes de alunos da <strong>Ilum Escola de Ciências</strong>.</p></h4>
 
 <h2><p align='center'>Estrutura do Repositório</p></h2>
 
@@ -55,3 +55,10 @@ A seguir são apresentados alguns exemplos de visualização gerados pelo notebo
   <img src="./Exemplos%20de%20plot%20de%20EDS%20mapping/sio2_nanoparticles_EDS_mapping/Imagens/Resultados/mapeamento_eds_Silício__Si_.png" width="350"><br>
   <em>Figura 3 – Mapa elementar do silício (Si) salvo individualmente. A opção <code>salvar="individual"</code> (ou <code>"ambos"</code>) permite exportar cada mapa em um arquivo PNG separado, com barra de escala e título próprios.</em>
 </p>
+
+<h2><p align='center'>Sobre o Autor e Considerações Finais</p></h2>
+
+<h4><p align='justify'>
+Este repositório foi criado por um ex-aluno da <strong>Ilum Escola de Ciências</strong> que atualmente atua como analista de laboratório, operando um microscópio eletrônico de transmissão. O material foi desenvolvido com o intuito de facilitar o dia a dia de alunos da Ilum que precisarão tratar dados de STEM/EDS em suas pesquisas e projetos. <br>
+O código foi pensado para ser aberto e didático: <strong>encorajo fortemente que você explore o código a fundo, compreenda cada etapa e faça as edições que considerar necessárias</strong>. Sinta-se à vontade para adaptar as funções, os parâmetros, os temas e os formatos de saída às suas próprias necessidades. Tenho plena confiança na capacidade dos alunos da Ilum de entender o funcionamento do código e de modificá-lo livremente, tornando-o cada vez mais adequado aos seus objetivos.
+</p></h4>
